@@ -184,14 +184,15 @@ nav #navbar-menu > li a{
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 20px; 
-    width: 95%; 
+    gap: 1.5rem; 
+    width: 90%; 
+    max-width: 1250px;
     margin: 0 auto; 
 }
 
 .portfolio-item {
-    width: calc(33.33% - 20px);
-    height: calc(33.33% - 20px);
+    flex: 1 1 calc(33.333% - 1.5rem); 
+    min-width: 280px;
     background-position: center;
     display: flex;
     flex-direction: column;
